@@ -85,7 +85,7 @@ that the majority of traffic was TCP-based, with smaller portions of DNS and HTT
 
 ![image alt](https://github.com/hostzubair/Wireshark/blob/213a3e5936798dd16bdc4f08151dafd860289e12/Images/Screenshot%20(69).png)
 
-# Conclusion
+# Result
 
 
 Protocol Breakdown:TCP and HTTP were the dominant protocols observed, indicating ongoing
@@ -107,6 +107,10 @@ suggesting stable network performance.
 
 Security Observations: Some unencrypted HTTP packets revealed plaintext information,
 highlighting the importance of using HTTPS for secure data transmission.
+
+
+# Conclusion
+
 
 The project successfully demonstrated how Wireshark can be used to capture, analyze, and
 interpret network traffic. Through filtering, packet inspection, and protocol analysis, a deep
